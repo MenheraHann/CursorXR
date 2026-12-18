@@ -1,0 +1,102 @@
+{
+  "activeScenePath": "Sources/Scenes/Cursor.usda",
+  "detail": "full",
+  "scenes": [
+    {
+      "bundlePath": "Sources/Scenes/Cursor.usda",
+      "container": {
+        "appContainer": "Stage",
+        "bounded": false,
+        "contentHost": null,
+        "coordinateSystem": "right-handed, meters",
+        "editorType": "Stage",
+        "isDefault": false,
+        "showUISample": false,
+        "sizeDp": null,
+        "sizeMeters": null,
+        "source": "editor-viewport-container-settings",
+        "spaceRequirement": "FullSpace",
+        "unit": "DevicePoint",
+        "usageHint": "Use Stage for immersive unbounded 3D content."
+      },
+      "entities": [
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Crystal",
+          "parentPath": "Root",
+          "path": "Root/Crystal",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/Cursor/Root/Crystal",
+                "type": "SHADER_GRAPH"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        }
+      ],
+      "entityCount": 1,
+      "guid": "98060a02-9788-4b46-930a-568add9b5790",
+      "hierarchy": [
+        {
+          "active": true,
+          "children": [],
+          "name": "Crystal",
+          "path": "Root/Crystal",
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        }
+      ],
+      "id": "scene:cursor:127834b994bc454a",
+      "name": "Cursor",
+      "rootCount": 1,
+      "sourcePath": "Sources/Scenes/Cursor.usda",
+      "warnings": [],
+      "runtimeSceneKey": "Scenes/Cursor"
+    }
+  ],
+  "schemaVersion": "0.1",
+  "scope": "bundle_scenes",
+  "source": "pack_editor_bundle",
+  "sourceTool": "export_bundle_scene_manifest",
+  "warnings": [],
+  "runtimeSceneRoot": "Sources"
+}
